@@ -1,5 +1,11 @@
 # Versions de DSNap
 
+## 1.2.2 — décembre 2026
+
+- DSNap s'appelle désormais **Cerfaless DSN**. Le paquet npm garde son nom (`cerfaless-dsnap`) : rien à changer dans votre installation.
+- Même numéro que la fiche du registre officiel MCP (1.2.2, « Cerfaless DSN : DSN et paie du président de SASU »), qui annonce aussi le connecteur en ligne https://cerfaless.fr/mcp/dsnap.
+- Aucun changement de calcul de paie, de DSN ni de dépôt par rapport à la 1.2.0.
+
 ## 1.2.0 — novembre 2026
 
 - DSNap passe à 2027 en gardant 2026 : les règles de paie et la norme DSN sont choisies d'après le mois déclaré. Mois de 2026 : règles 2026 et norme P26V01, y compris la DSN de décembre 2026 due le 15 janvier 2027 et les rattrapages faits en 2027. Mois de 2027 : norme P27V01 (cahier technique 2027.1).

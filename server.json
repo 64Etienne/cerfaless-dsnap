@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.64Etienne/cerfaless-dsnap",
-  "title": "DSNap",
-  "description": "Paie et DSN (déclaration sociale nominative) du président de SASU, déposées sur net-entreprises.",
-  "version": "1.2.0",
+  "title": "Cerfaless DSN : DSN et paie du président de SASU",
+  "description": "MCP DSN : paie et déclaration sociale nominative du président de SASU, déposée sur net-entreprises.",
+  "version": "1.2.2",
   "websiteUrl": "https://cerfaless.fr/dsnap",
   "repository": { "url": "https://github.com/64Etienne/cerfaless-dsnap", "source": "github" },
   "packages": [
@@ -11,9 +11,15 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "cerfaless-dsnap",
-      "version": "1.2.0",
+      "version": "1.2.2",
       "runtimeHint": "npx",
       "transport": { "type": "stdio" }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cerfaless.fr/mcp/dsnap"
     }
   ]
 }
