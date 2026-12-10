@@ -1,8 +1,8 @@
 {
   "name": "cerfaless-dsnap",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "mcpName": "io.github.64Etienne/cerfaless-dsnap",
-  "description": "Serveur MCP local : paie et DSN du président de SASU, dépôt sur net-entreprises. DSN néant gratuite.",
+  "description": "Cerfaless DSN, serveur MCP DSN : paie et DSN du président de SASU, déposées sur net-entreprises. DSN néant gratuite.",
   "homepage": "https://cerfaless.fr/dsnap",
   "repository": { "type": "git", "url": "git+https://github.com/64Etienne/cerfaless-dsnap.git" },
   "bugs": "https://cerfaless.fr/contact",
