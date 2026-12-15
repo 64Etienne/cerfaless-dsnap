@@ -1,6 +1,6 @@
 # Cerfaless DSN : serveur MCP pour la DSN (déclaration sociale nominative)
 
-[![DSNap MCP server](https://mcprush.com/badge/dsnap-mcp/card.svg)](https://mcprush.com/to/dsnap-mcp?ref=badge) [![64Etienne/cerfaless-dsnap MCP server](https://glama.ai/mcp/servers/64Etienne/cerfaless-dsnap/badges/score.svg)](https://glama.ai/mcp/servers/64Etienne/cerfaless-dsnap) [![mcptry](https://mcptry.com/badge/io.github.64Etienne/cerfaless-dsnap)](https://mcptry.com/servers/io.github.64Etienne/cerfaless-dsnap)
+[![DSNap MCP server](https://mcprush.com/badge/dsnap-mcp/card.svg)](https://mcprush.com/to/dsnap-mcp?ref=badge) [![64Etienne/cerfaless-dsnap MCP server](https://glama.ai/mcp/servers/64Etienne/cerfaless-dsnap/badges/score.svg)](https://glama.ai/mcp/servers/64Etienne/cerfaless-dsnap) [![mcptry](https://mcptry.com/badge/io.github.64Etienne/cerfaless-dsnap)](https://mcptry.com/servers/io.github.64Etienne/cerfaless-dsnap) [![Listed on MCP Market](https://mcpmarket.com/badge/server/cerfaless-dsnap.svg)](https://mcpmarket.com/server/cerfaless-dsnap?utm_source=readme&utm_medium=badge)
 
 **Un MCP DSN pour la France : la paie et la DSN du président de SASU, préparées, contrôlées et déposées sur net-entreprises depuis Claude.**
 
