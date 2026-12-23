@@ -9,7 +9,7 @@ Anciennement DSNap : dans Claude, l'extension et la phrase « Configure DSNap »
 Vous êtes président de SASU (ou de SAS), assimilé salarié, et vous déposez chaque mois une DSN, avec ou sans salaire. Dites à Claude « Prépare ma DSN d'octobre » : Cerfaless DSN calcule la paie, écrit le bulletin et la note de frais en PDF, fabrique la DSN, la contrôle comme net-entreprises, la dépose en test, puis en réel après votre feu vert, et lit les retours.
 
 - **DSN néant gratuite, sans limite.** Un mois sans salaire se déclare en deux phrases.
-- **Paie avec salaire :** 6,90 € par mois ou 70 € par an, sans engagement. Essai gratuit de 7 jours, avec votre première paie complète (bulletin et fichier DSN) : il se commence sur [cerfaless.fr/compte](https://cerfaless.fr/compte), avec une carte bancaire, et s'arrête quand vous voulez. Dans l'extension, la paie avec salaire s'ouvre avec l'abonnement.
+- **Paie avec salaire :** 6,90 € par mois ou 70 € par an, sans engagement. Votre bulletin s'affiche d'abord en aperçu sur [cerfaless.fr/compte/paie](https://cerfaless.fr/compte/paie), gratuitement, sans compte ni carte. Dans l'extension, la paie avec salaire s'ouvre avec l'abonnement.
 - **Contrôles avant dépôt :** format et encodage, cohérences du cahier technique, recalcul du bordereau Urssaf CTP par CTP, et chaque code (NAF, PCS-ESE, risque AT, Urssaf, barème du prélèvement à la source…) vérifié dans les tables officielles de net-entreprises, mises à jour automatiquement.
 - **Garde-fous :** pas de dépôt réel sans dépôt test conforme du même fichier ni sans votre accord explicite (sauf si vous choisissez vous-même le dépôt automatique) ; Cerfaless DSN refuse de redéposer un mois qu'il a déjà déposé, et bloque le mois si un envoi est resté sans réponse, jusqu'à vérification sur net-entreprises.
 - **Vos données restent chez vous :** identifiants net-entreprises chiffrés dans le trousseau de votre ordinateur, numéro de sécurité sociale saisi sur une page locale et masqué dans toutes les réponses de Cerfaless DSN à Claude. Le fichier DSN et le bulletin sont fabriqués sur votre ordinateur. Pour le calcul, le salaire est envoyé à cerfaless.fr, sans votre nom ; il n'est pas conservé.
@@ -17,6 +17,8 @@ Vous êtes président de SASU (ou de SAS), assimilé salarié, et vous déposez 
 Cerfaless DSN fait partie de **Cerfaless**, des outils qui font vos démarches administratives avec Claude et les déposent pour de vrai.
 
 Site : https://cerfaless.fr/dsnap · Aide : https://cerfaless.fr/dsnap/aide
+
+Données ouvertes : les dates limites de la DSN 2026 et 2027, en CSV, Excel, PDF et agenda, sont [sur cerfaless.fr](https://cerfaless.fr/guides/date-limite-dsn) et [sur data.gouv.fr](https://www.data.gouv.fr/datasets/calendrier-des-dates-limites-de-la-dsn-declaration-sociale-nominative-2026-et-2027) (Licence Ouverte 2.0).
 
 ## Ce que Cerfaless DSN couvre
 
@@ -84,7 +86,7 @@ En mode démonstration, rien n'est envoyé à net-entreprises ni au service d'ab
 - **Données de paie** (identité du président dont le numéro de sécurité sociale, adresse, coordonnées bancaires de la société) : stockées uniquement sur votre ordinateur, dans votre dossier de paie. Pour le calcul d'une paie avec salaire, le salaire est envoyé à cerfaless.fr, avec les options de calcul, sans nom ni numéro de sécurité sociale ; il n'est pas conservé. Choisissez un dossier qui n'est pas synchronisé avec un service en ligne si vous ne voulez pas que ces fichiers y soient copiés (par défaut : `Cerfaless DSN` dans votre dossier personnel). Elles sont transmises à net-entreprises seulement quand vous déposez une DSN, comme le prévoit la déclaration sociale nominative.
 - **Identifiants net-entreprises** : chiffrés dans le trousseau de votre système, utilisés seulement pour vous authentifier auprès de net-entreprises. Jamais transmis à SASU EBO ni à Claude.
 - **Ce que voit Claude** : les résultats des outils (montants, statuts, chemins de fichiers, messages de contrôle), numéros de sécurité sociale masqués. Les conversations relèvent de la politique de confidentialité d'Anthropic.
-- **Service d'abonnement** : empreinte du SIREN, identifiant d'installation et version, vérifiés auprès de Stripe, qui conserve l'empreinte et, dès que vous validez votre carte pour l'essai ou l'abonnement, les informations de facturation ; conservés pendant l'essai et l'abonnement, puis 3 ans. Factures conservées 10 ans (obligation comptable). Paiement par Stripe (Stripe Payments Europe).
+- **Service d'abonnement** : empreinte du SIREN, identifiant d'installation et version, vérifiés auprès de Stripe, qui conserve l'empreinte et, dès que vous validez le paiement, les informations de facturation ; conservés pendant l'abonnement, puis 3 ans. Factures conservées 10 ans (obligation comptable). Paiement par Stripe (Stripe Payments Europe).
 - **Vos droits** (RGPD) : accès, rectification, effacement, opposition, portabilité, via https://cerfaless.fr/contact ; réclamation auprès de la CNIL (www.cnil.fr). Effacer Cerfaless DSN de votre ordinateur supprime toutes les données locales : désinstallez l'extension ou le plugin, puis supprimez le dossier de données et, si vous le souhaitez, le dossier de paie.
 
 Politique complète : https://cerfaless.fr/confidentialite · fichier `PRIVACY.md`.
