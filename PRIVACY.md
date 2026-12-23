@@ -1,6 +1,6 @@
 # Politique de confidentialité de DSNap
 
-Dernière mise à jour : 21 octobre 2026. Version complète : https://cerfaless.fr/confidentialite.
+Dernière mise à jour : 23 décembre 2026. Version complète : https://cerfaless.fr/confidentialite.
 
 **Responsable du traitement** : SASU EBO, société par actions simplifiée unipersonnelle, SIREN 992 652 024, siège à Toulouse (31400). Contact : https://cerfaless.fr/contact.
 
@@ -16,7 +16,7 @@ DSNap fonctionne sur votre ordinateur. Les données nécessaires à la paie et �
 | net-entreprises.fr (site public) | Aucune donnée personnelle (téléchargement des tables publiques) | Au plus toutes les 12 heures | Intérêt légitime (exactitude des contrôles) |
 | Service d'abonnement DSNap (SASU EBO, cerfaless.fr) | Empreinte SHA-256 du SIREN, identifiant d'installation aléatoire, version de DSNap. Le service ne conserve rien lui-même : il interroge Stripe, sans journaliser d'adresse IP ni d'empreinte | Paie ou dépôt réel avec salaire, consultation de l'état | Exécution du contrat |
 | Service de calcul DSNap (SASU EBO, cerfaless.fr) | Empreinte SHA-256 du SIREN, identifiant d'installation, mois, salaire brut, options de calcul (ACRE, taux de prélèvement à la source, frais, titres-restaurant), département. Jamais le nom, le numéro de sécurité sociale, l'adresse, la banque ni les identifiants. Calcul en mémoire, rien d'écrit ni de journalisé ; seul le nombre de calculs par société et par mois est gardé, 13 mois | Paie avec salaire, aperçu de l'essai, simulation | Exécution du contrat (abonnement) |
-| Stripe (Stripe Payments Europe Ltd), base de données du service d'abonnement | Dès l'essai : empreinte du SIREN et date de début d'essai. À la souscription : adresse électronique, moyen de paiement, raison sociale, adresse et numéro de TVA de facturation (qui contient le SIREN), abonnement et factures | Essai, souscription et gestion de l'abonnement | Exécution du contrat, obligation légale (factures) |
+| Stripe (Stripe Payments Europe Ltd), base de données du service d'abonnement | Dès l'ouverture de la page d'essai ou de paiement sur cerfaless.fr : empreinte du SIREN, SIREN, empreinte de votre compte Cerfaless. Quand vous validez votre carte, pour l'essai comme pour l'abonnement : adresse électronique, moyen de paiement, raison sociale, adresse et numéro de TVA de facturation (qui contient le SIREN), abonnement et factures | Essai, souscription et gestion de l'abonnement | Exécution du contrat, obligation légale (factures) |
 | Anthropic (Claude) | Les résultats des outils affichés dans la conversation (montants, statuts, chemins de fichiers, messages de contrôle), sans numéro de sécurité sociale ni identifiants | À chaque utilisation | Votre usage de Claude, selon la politique d'Anthropic |
 
 Aucune donnée n'est vendue, louée ni utilisée pour de la publicité.
@@ -37,4 +37,4 @@ Accès, rectification, effacement, limitation, opposition, portabilité : https:
 
 ## 6. Hébergement et transferts hors de l'Union européenne
 
-Le site et le service d'abonnement sont hébergés sur un serveur loué par SASU EBO (hébergeur indiqué dans les mentions légales de cerfaless.fr). Le paiement est assuré par Stripe, qui peut transférer des données hors de l'Union européenne dans le cadre de protection des données UE–États-Unis et des clauses contractuelles types de la Commission européenne. Pendant l'essai, le SIREN n'est pas transmis en clair, seulement son empreinte ; un SIREN pouvant être retrouvé à partir de son empreinte, elle est traitée comme une donnée personnelle. Une fois abonné, vos informations de facturation sont chez Stripe.
+Le site et le service d'abonnement sont hébergés sur un serveur loué par SASU EBO (hébergeur indiqué dans les mentions légales de cerfaless.fr). Le paiement est assuré par Stripe, qui peut transférer des données hors de l'Union européenne dans le cadre de protection des données UE–États-Unis et des clauses contractuelles types de la Commission européenne. L'extension ne transmet pas le SIREN en clair, seulement son empreinte ; un SIREN pouvant être retrouvé à partir de son empreinte, elle est traitée comme une donnée personnelle. Quand vous commencez l'essai ou l'abonnement sur cerfaless.fr, votre SIREN et vos informations de facturation sont enregistrés chez Stripe.
